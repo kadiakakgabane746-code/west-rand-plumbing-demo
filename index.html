@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fictional demonstration website for West Rand Plumbing & Maintenance.">
+  <title>West Rand Plumbing & Maintenance | Johannesburg</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="West Rand Plumbing home">
+      <span class="brand-mark" aria-hidden="true">WR</span>
+      <span><strong>West Rand</strong><small>Plumbing & Maintenance</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+      <a href="#services">Services</a>
+      <a href="#emergency">Emergency help</a>
+      <a href="#projects">Projects</a>
+      <a href="#areas">Areas</a>
+      <a class="nav-quote" href="#contact">Request a quote</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Fictional portfolio demonstration</p>
+        <h1>Reliable plumbing and maintenance for homes and businesses.</h1>
+        <p>Leak repairs, blocked drains, geysers and everyday maintenance across Johannesburg and the West Rand.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://wa.me/27700000000?text=Hello%2C%20I%20would%20like%20to%20request%20a%20plumbing%20quote." target="_blank" rel="noopener">WhatsApp for a quote</a>
+          <a class="button secondary" href="#services">View services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Service highlights">
+      <div><strong>General plumbing</strong><span>Repairs and installations</span></div>
+      <div><strong>Drain clearing</strong><span>Homes and businesses</span></div>
+      <div><strong>Geyser support</strong><span>Diagnosis and repairs</span></div>
+      <div><strong>Maintenance</strong><span>Scheduled property care</span></div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Our services</p>
+        <h2>Practical solutions for everyday plumbing problems.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card"><h3>General plumbing</h3><p>Taps, toilets, cisterns, pipe leaks and plumbing repairs for residential and commercial properties.</p></article>
+        <article class="card"><h3>Blocked drains</h3><p>Assessment and clearing of blocked sinks, toilets, showers and accessible drainage lines.</p></article>
+        <article class="card"><h3>Geyser services</h3><p>Geyser fault diagnosis, leak checks, replacement assistance and maintenance support.</p></article>
+        <article class="card"><h3>Pipe maintenance</h3><p>Leak detection support, pipe repairs, valve replacements and preventative maintenance checks.</p></article>
+        <article class="card"><h3>Bathroom fittings</h3><p>Installation and replacement of practical bathroom fixtures and water-using fittings.</p></article>
+        <article class="card"><h3>Property maintenance</h3><p>Routine maintenance support for landlords, offices, complexes and small commercial premises.</p></article>
+      </div>
+    </section>
+
+    <section id="emergency" class="emergency">
+      <div>
+        <p class="eyebrow">Emergency plumbing</p>
+        <h2>Act quickly to limit water damage.</h2>
+        <p>If safe to do so, close the nearest isolation valve, switch off the geyser if it is leaking, and keep clear of electrical hazards.</p>
+      </div>
+      <a class="button light" href="tel:+27110000000">Call demonstration number</a>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Project gallery</p>
+        <h2>Example work from this fictional portfolio.</h2>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80" alt="Maintenance professional working in a building" loading="lazy">
+          <figcaption>Property maintenance</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=80" alt="Professional tools at a construction site" loading="lazy">
+          <figcaption>Installation preparation</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=900&q=80" alt="Technician carrying out repair work" loading="lazy">
+          <figcaption>Repairs and servicing</figcaption>
+        </figure>
+      </div>
+      <p class="photo-note">Demonstration photography sourced from Unsplash. These images represent services and are not photographs of a real West Rand Plumbing team.</p>
+    </section>
+
+    <section id="areas" class="section areas">
+      <div>
+        <p class="eyebrow">Service areas</p>
+        <h2>Serving Johannesburg and the West Rand.</h2>
+      </div>
+      <ul>
+        <li>Roodepoort</li><li>Randburg</li><li>Krugersdorp</li><li>Randfontein</li>
+        <li>Florida</li><li>Honeydew</li><li>Ruimsig</li><li>Surrounding suburbs</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <p class="eyebrow">Request a quote</p>
+        <h2>Tell us what needs attention.</h2>
+        <p>This is a fictional demonstration. A live version would connect to the business owner's preferred WhatsApp or email.</p>
+      </div>
+      <form id="quote-form">
+        <label>Name<input name="name" required></label>
+        <label>Phone<input name="phone" type="tel" required></label>
+        <label>Area<input name="area" required></label>
+        <label>Service needed
+          <select name="service" required>
+            <option value="">Choose a service</option>
+            <option>Leak or pipe repair</option>
+            <option>Blocked drain</option>
+            <option>Geyser service</option>
+            <option>Bathroom fitting</option>
+            <option>Property maintenance</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" rows="4"></textarea></label>
+        <button class="button primary" type="submit">Prepare WhatsApp enquiry</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>West Rand Plumbing & Maintenance</strong>
+      <p>Fictional demonstration website — not a real operating business.</p>
+    </div>
+    <div>
+      <p>Demo contact: demo@westrandplumbing.example</p>
+      <p>Demo phone: 011 100 0000</p>
+    </div>
+  </footer>
+  <a class="floating-whatsapp" href="https://wa.me/27700000000?text=Hello%2C%20I%20need%20a%20plumbing%20quote." target="_blank" rel="noopener" aria-label="WhatsApp demonstration business">WhatsApp</a>
+  <script src="script.js"></script>
+</body>
+</html>
